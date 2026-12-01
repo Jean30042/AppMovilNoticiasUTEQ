@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.AppMovilNoticiasUTEQ" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/fondo</item>
+        <item name="android:colorPrimary">@color/uteq_verde</item>
+        <item name="android:colorPrimaryDark">@color/uteq_verde_oscuro</item>
+        <item name="android:colorAccent">@color/uteq_verde</item>
+        <item name="android:statusBarColor">@color/uteq_verde_oscuro</item>
+    </style>
+</resources>

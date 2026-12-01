@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Paleta institucional UTEQ -->
+    <color name="uteq_verde_oscuro">#FF0A4F27</color>
+    <color name="uteq_verde">#FF13803F</color>
+    <color name="uteq_verde_claro">#FF4CAF50</color>
+    <color name="uteq_verde_suave">#FFDDF1E3</color>
+    <color name="uteq_amarillo">#FFF2B705</color>
+    <color name="youtube_rojo">#FFE53935</color>
+
+    <color name="fondo">#FFF2F5F3</color>
+    <color name="tarjeta">#FFFFFFFF</color>
+    <color name="texto_titulo">#FF1C2420</color>
+    <color name="texto_secundario">#FF5E6B64</color>
+    <color name="texto_terciario">#FF8A958F</color>
+    <color name="enlace">#FF1A5FB4</color>
+    <color name="icono_azul">#FF13803F</color>
+    <color name="divisor">#FFE3E8E5</color>
+    <color name="tab_inactivo">#FF7D8781</color>
+    <color name="blanco_80">#CCFFFFFF</color>
+    <color name="negro_55">#8C000000</color>
+</resources>

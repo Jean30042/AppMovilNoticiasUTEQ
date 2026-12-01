@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/raiz"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo"
+    android:orientation="vertical">
+
+    <!-- ===== Encabezado verde institucional ===== -->
+    <LinearLayout
+        android:id="@+id/encabezado"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_header"
+        android:elevation="6dp"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="16dp"
+            android:paddingTop="12dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="14dp">
+
+            <!-- Logos sobre tarjeta blanca -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="58dp"
+                android:background="@drawable/bg_logo_card"
+                android:elevation="2dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="10dp"
+                android:paddingEnd="10dp">
+
+                <ImageView
+                    android:id="@+id/imgLogoUteq"
+                    android:layout_width="wrap_content"
+                    android:layout_height="46dp"
+                    android:adjustViewBounds="true"
+                    android:contentDescription="Logo UTEQ"
+                    android:src="@drawable/logo_uteq" />
+
+                <ImageView
+                    android:id="@+id/imgEscudo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="48dp"
+                    android:adjustViewBounds="true"
+                    android:contentDescription="Escudo UTEQ"
+                    android:src="@drawable/escudo_uteq"
+                    android:visibility="gone" />
+
+                <ImageView
+                    android:id="@+id/imgLogoYoutube"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:layout_marginStart="8dp"
+                    android:adjustViewBounds="true"
+                    android:contentDescription="YouTube UTEQ Noticias"
+                    android:src="@drawable/logo_youtube_uteq"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="14dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/txtTituloSeccion"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif-medium"
+                    android:textColor="@color/white"
+                    android:textSize="19sp" />
+
+                <TextView
+                    android:id="@+id/txtSubtituloSeccion"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:textColor="@color/blanco_80"
+                    android:textSize="12.5sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Franja amarilla UTEQ -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="4dp"
+            android:background="@color/uteq_amarillo" />
+    </LinearLayout>
+
+    <!-- ===== Contenido ===== -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+            android:id="@+id/swipe"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <ListView
+                android:id="@+id/listView"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:clipToPadding="false"
+                android:divider="@null"
+                android:dividerHeight="0dp"
+                android:layoutAnimation="@anim/layout_lista"
+                android:listSelector="@android:color/transparent"
+                android:paddingTop="6dp"
+                android:paddingBottom="6dp"
+                android:scrollbarStyle="outsideOverlay" />
+        </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+
+        <!-- Estado vacío / error -->
+        <LinearLayout
+            android:id="@+id/estado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:padding="32dp"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/txtEstadoTitulo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-medium"
+                android:gravity="center"
+                android:textColor="@color/texto_titulo"
+                android:textSize="17sp" />
+
+            <TextView
+                android:id="@+id/txtEstadoDetalle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:gravity="center"
+                android:textColor="@color/texto_secundario"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/btnReintentar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_boton_primario"
+                android:foreground="?android:attr/selectableItemBackground"
+                android:fontFamily="sans-serif-medium"
+                android:paddingStart="24dp"
+                android:paddingTop="10dp"
+                android:paddingEnd="24dp"
+                android:paddingBottom="10dp"
+                android:text="@string/reintentar"
+                android:textColor="@color/white" />
+        </LinearLayout>
+    </FrameLayout>
+
+    <!-- ===== Navegación inferior ===== -->
+    <LinearLayout
+        android:id="@+id/navInferior"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_bottom_nav"
+        android:elevation="8dp"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:id="@+id/tabNoticias"
+            style="@style/NavItem"
+            android:layout_height="68dp">
+
+            <ImageView
+                style="@style/NavIcono"
+                android:contentDescription="@string/tab_noticias"
+                android:src="@drawable/ic_nav_noticias" />
+
+            <TextView
+                style="@style/NavTexto"
+                android:text="@string/tab_noticias" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/tabVideos"
+            style="@style/NavItem"
+            android:layout_height="68dp">
+
+            <ImageView
+                style="@style/NavIcono"
+                android:contentDescription="@string/tab_videos"
+                android:src="@drawable/ic_nav_videos" />
+
+            <TextView
+                style="@style/NavTexto"
+                android:text="@string/tab_videos" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/tabRevistas"
+            style="@style/NavItem"
+            android:layout_height="68dp">
+
+            <ImageView
+                style="@style/NavIcono"
+                android:contentDescription="@string/tab_revistas"
+                android:src="@drawable/ic_nav_revistas" />
+
+            <TextView
+                style="@style/NavTexto"
+                android:text="@string/tab_revistas" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
